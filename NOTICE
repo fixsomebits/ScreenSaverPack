@@ -1,0 +1,107 @@
+FixSomeBits ScreenSaverPack
+Installer for the FixSomeBits screen savers
+Copyright (C) 2026 Markus Debus
+https://github.com/fixsomebits/ScreenSaverPack
+
+fixsomebits is a private, non-commercial hobby project.
+Website: https://www.fixsomebits.net  -  Contact: info@fixsomebits.net
+
+This program is free software: you can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by the
+Free Software Foundation, either version 3 of the License, or (at your
+option) any later version (GPL-3.0-or-later).
+
+This program is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General
+Public License (file LICENSE) for more details.
+
+--------------------------------------------------------------------------
+Additional terms under section 7 of the GNU GPL version 3
+--------------------------------------------------------------------------
+
+1. Attribution - section 7(b)
+   If you convey this program or a work based on it, you must
+   a) keep the copyright notices, the SPDX lines in the source files and
+      this NOTICE file, and
+   b) show the following attribution in the Appropriate Legal Notices of
+      the work (for example in its About dialog) or, if the work has no
+      interactive user interface, in the documentation that accompanies it:
+
+          Based on FixSomeBits ScreenSaverPack by Markus Debus
+          https://github.com/fixsomebits/ScreenSaverPack
+
+2. Modified versions - section 7(c)
+   Modified versions must be marked as changed and must not be presented
+   as the original ScreenSaverPack.
+
+--------------------------------------------------------------------------
+Disclaimer / Haftungsausschluss
+--------------------------------------------------------------------------
+
+(EN) This software is provided free of charge as a private, non-commercial
+project, WITHOUT ANY WARRANTY. Use it at your own risk and keep backups.
+Liability is limited to intent and gross negligence as far as the law
+allows; mandatory statutory liability remains unaffected. Sections 15 to 17
+of the GNU GPL v3 apply in addition.
+
+(DE) Diese Software wird unentgeltlich als privates, nicht-kommerzielles
+Projekt bereitgestellt, ohne Gewähr für Fehlerfreiheit, Eignung für einen
+bestimmten Zweck oder ununterbrochenen Betrieb. Die Nutzung erfolgt auf
+eigenes Risiko; legen Sie vor dem Einsatz Datensicherungen an. Der Autor
+haftet nur für Vorsatz und grobe Fahrlässigkeit (§§ 521, 523, 524 BGB);
+zwingende gesetzliche Haftung bleibt unberührt. Ergänzend gelten die
+Abschnitte 15 bis 17 der GNU GPL v3.
+BUNDLED SCREEN SAVERS
+---------------------
+
+The setup of ScreenSaverPack contains the following separate programs
+in unchanged form (an aggregate in the sense of section 5 of the GNU
+GPL). Each of them keeps its own license; its license and notice files
+are installed together with it to
+"%ProgramFiles%\fixsomebits\ScreenSaverPack\<name>\".
+
+  BoingBallScreensaver
+    https://github.com/fixsomebits/BoingBallScreensaver
+    MIT License - Copyright (c) 2025 Sinphaltimus (original Amiga Boing
+    Ball Screensaver), continued by Markus Debus
+
+  DigitalRainScreenSaver
+    https://github.com/fixsomebits/DigitalRainScreenSaver
+    GPL-3.0-or-later with additional terms (NOTICE) - Markus Debus
+
+  GoodNewsScreenSaver
+    https://github.com/fixsomebits/GoodNewsScreenSaver
+    GPL-3.0-or-later with additional terms (NOTICE) - Markus Debus;
+    contains third-party code listed in its NOTICE;
+    contains the QR Code generator library (c) Project Nayuki, MIT
+    License (LICENSE.qrcodegen.txt)
+
+  KBEScreenSaver
+    https://github.com/fixsomebits/KBEScreenSaver
+    GPL-3.0-or-later with additional terms (NOTICE) - Markus Debus
+
+  NerdScreenSaver
+    https://github.com/fixsomebits/NerdScreenSaver
+    GPL-3.0-or-later with additional terms (NOTICE) - Markus Debus
+
+  RandomScreensaver
+    https://github.com/fixsomebits/RandomScreensaver
+    GPL-3.0-or-later with additional terms (NOTICE) - Markus Debus
+
+  VideoWallScreenSaver
+    https://github.com/fixsomebits/VideoWallScreenSaver
+    GPL-3.0-or-later with additional terms (NOTICE) - Markus Debus;
+    VLC media player is not included (it is loaded from a separate
+    VLC installation, if present)
+
+The setup program and uninstaller are created with Inno Setup
+(https://jrsoftware.org/isinfo.php) by Jordan Russell and Martijn Laan,
+under the Inno Setup License.
+
+The screen savers are built with MinGW-w64/GCC and contain parts of the
+GCC runtime libraries (GPL-3.0 with the GCC Runtime Library Exception) and
+of the mingw-w64 runtime (permissive licenses, see
+licenses/COPYING.MinGW-w64-runtime.txt).
+
+

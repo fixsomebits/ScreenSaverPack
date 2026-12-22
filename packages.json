@@ -1,0 +1,406 @@
+{
+  "comment": "Screen savers bundled in ScreenSaverPack. Each entry pins one GitHub release: tag, ZIP asset(s) and their SHA-256. tools/Fetch-Payload.ps1 downloads, verifies and unpacks them into payload\\. To update a screen saver, change tag/version/asset names/paths and run tools\\Fetch-Payload.ps1 -UpdateHashes. description contains one text per setup language (see installer\\ScreenSaverPack.iss). packVersion is the version of the pack (installer) itself. Release files follow the scheme <Name>-<version>.zip with one folder of the same name that contains the 64-bit <Name>.scr (releases are 64-bit only).",
+  "packVersion": "1.5.9",
+  "packages": [
+    {
+      "id": "BoingBallScreensaver",
+      "component": "boingball",
+      "repo": "fixsomebits/BoingBallScreensaver",
+      "version": "2.11.3",
+      "tag": "v2.11.3",
+      "license": "MIT",
+      "description": {
+        "en": "Amiga Boing Ball demo with OpenGL, sound and many options",
+        "cs": "Demo Amiga Boing Ball s OpenGL, zvukem a mnoha možnostmi",
+        "da": "Amiga Boing Ball-demo med OpenGL, lyd og mange indstillinger",
+        "de": "Amiga-Boing-Ball-Demo mit OpenGL, Sound und vielen Optionen",
+        "es": "Demo Boing Ball de Amiga con OpenGL, sonido y muchas opciones",
+        "fi": "Amigan Boing Ball -demo: OpenGL, äänet ja paljon asetuksia",
+        "fr": "Démo Boing Ball de l'Amiga avec OpenGL, sons et nombreuses options",
+        "it": "Demo Boing Ball dell'Amiga con OpenGL, suoni e molte opzioni",
+        "nl": "Boing Ball-demo van de Amiga met OpenGL, geluid en veel opties",
+        "nb": "Amiga Boing Ball-demo med OpenGL, lyd og mange valg",
+        "pl": "Demo Boing Ball z Amigi: OpenGL, dźwięk i wiele opcji",
+        "pt": "Demo Boing Ball do Amiga com OpenGL, som e muitas opções",
+        "ru": "Демо Boing Ball с Amiga: OpenGL, звук и множество настроек",
+        "sv": "Amigans Boing Ball-demo med OpenGL, ljud och många inställningar",
+        "uk": "Демо Boing Ball з Amiga: OpenGL, звук і багато налаштувань"
+      },
+      "userData": [],
+      "assets": [
+        {
+          "name": "BoingBallScreensaver-2.11.3.zip",
+          "sha256": "ead6747f5c64e2152665670080940fac28c4fa2e261a98c04b4e217e1130245e"
+        }
+      ],
+      "scr": {
+        "x64": {
+          "asset": "BoingBallScreensaver-2.11.3.zip",
+          "path": "BoingBallScreensaver-2.11.3/BoingBallScreensaver.scr"
+        }
+      },
+      "docs": [
+        {
+          "asset": "BoingBallScreensaver-2.11.3.zip",
+          "path": "BoingBallScreensaver-2.11.3/README.md"
+        },
+        {
+          "asset": "BoingBallScreensaver-2.11.3.zip",
+          "path": "BoingBallScreensaver-2.11.3/LICENSE"
+        }
+      ]
+    },
+    {
+      "id": "DigitalRainScreenSaver",
+      "component": "digitalrain",
+      "repo": "fixsomebits/DigitalRainScreenSaver",
+      "version": "1.8.1",
+      "tag": "v1.8.1",
+      "license": "GPL-3.0-or-later",
+      "description": {
+        "en": "Falling digital rain with your own messages",
+        "cs": "Padající digitální déšť s vlastními texty",
+        "da": "Faldende digital regn med dine egne tekster",
+        "de": "Fallender digitaler Regen mit eigenen Texten",
+        "es": "Lluvia digital con sus propios mensajes",
+        "fi": "Putoava digitaalinen sade omilla teksteilläsi",
+        "fr": "Pluie numérique avec vos propres messages",
+        "it": "Pioggia digitale con i propri messaggi",
+        "nl": "Vallende digitale regen met uw eigen teksten",
+        "nb": "Fallende digitalt regn med dine egne tekster",
+        "pl": "Spadający cyfrowy deszcz z własnymi tekstami",
+        "pt": "Chuva digital com as suas próprias mensagens",
+        "ru": "Падающий цифровой дождь с вашими текстами",
+        "sv": "Fallande digitalt regn med dina egna texter",
+        "uk": "Падаючий цифровий дощ із вашими текстами"
+      },
+      "userData": [],
+      "assets": [
+        {
+          "name": "DigitalRainScreenSaver-1.8.1.zip",
+          "sha256": "11afb4a041466d1fd27043fc8e6750076d742ec68494d6d3387c32d78f5c85dc"
+        }
+      ],
+      "scr": {
+        "x64": {
+          "asset": "DigitalRainScreenSaver-1.8.1.zip",
+          "path": "DigitalRainScreenSaver-1.8.1/DigitalRainScreenSaver.scr"
+        }
+      },
+      "docs": [
+        {
+          "asset": "DigitalRainScreenSaver-1.8.1.zip",
+          "path": "DigitalRainScreenSaver-1.8.1/README.md"
+        },
+        {
+          "asset": "DigitalRainScreenSaver-1.8.1.zip",
+          "path": "DigitalRainScreenSaver-1.8.1/CHANGELOG.md"
+        },
+        {
+          "asset": "DigitalRainScreenSaver-1.8.1.zip",
+          "path": "DigitalRainScreenSaver-1.8.1/LICENSE"
+        },
+        {
+          "asset": "DigitalRainScreenSaver-1.8.1.zip",
+          "path": "DigitalRainScreenSaver-1.8.1/NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "GoodNewsScreenSaver",
+      "component": "goodnews",
+      "repo": "fixsomebits/GoodNewsScreenSaver",
+      "version": "1.8.3",
+      "tag": "v1.8.3",
+      "license": "GPL-3.0-or-later",
+      "description": {
+        "en": "Current positive news (and optionally general news) from RSS feeds",
+        "cs": "Aktuální pozitivní zprávy (volitelně i obecné) z kanálů RSS",
+        "da": "Aktuelle positive nyheder (valgfrit også generelle nyheder) fra RSS-feeds",
+        "de": "Aktuelle positive Nachrichten (optional auch allgemeine Nachrichten) aus RSS-Feeds",
+        "es": "Noticias positivas actuales (y, si se desea, generales) de canales RSS",
+        "fi": "Ajankohtaisia myönteisiä uutisia (valinnaisesti myös yleisiä) RSS-syötteistä",
+        "fr": "Actualités positives (et générales en option) issues de flux RSS",
+        "it": "Notizie positive attuali (e, a scelta, generali) da feed RSS",
+        "nl": "Actueel positief nieuws (naar keuze ook algemeen nieuws) uit RSS-feeds",
+        "nb": "Aktuelle positive nyheter (valgfritt også generelle nyheter) fra RSS-feeder",
+        "pl": "Aktualne pozytywne wiadomości (opcjonalnie także ogólne) z kanałów RSS",
+        "pt": "Notícias positivas atuais (e, opcionalmente, gerais) de feeds RSS",
+        "ru": "Свежие позитивные новости (по желанию и общие) из RSS-лент",
+        "sv": "Aktuella positiva nyheter (och allmänna nyheter som tillval) från RSS-flöden",
+        "uk": "Свіжі позитивні новини (за бажанням і загальні) з RSS-стрічок"
+      },
+      "userData": [
+        "{localappdata}\\GoodNewsScreenSaver"
+      ],
+      "assets": [
+        {
+          "name": "GoodNewsScreenSaver-1.8.3.zip",
+          "sha256": "553e0f5ac7f166dee33501bf84d928311bea831fa4ecab8f6eec45487f8215b3"
+        }
+      ],
+      "scr": {
+        "x64": {
+          "asset": "GoodNewsScreenSaver-1.8.3.zip",
+          "path": "GoodNewsScreenSaver-1.8.3/GoodNewsScreenSaver.scr"
+        }
+      },
+      "docs": [
+        {
+          "asset": "GoodNewsScreenSaver-1.8.3.zip",
+          "path": "GoodNewsScreenSaver-1.8.3/README.md"
+        },
+        {
+          "asset": "GoodNewsScreenSaver-1.8.3.zip",
+          "path": "GoodNewsScreenSaver-1.8.3/CHANGELOG.md"
+        },
+        {
+          "asset": "GoodNewsScreenSaver-1.8.3.zip",
+          "path": "GoodNewsScreenSaver-1.8.3/LICENSE"
+        },
+        {
+          "asset": "GoodNewsScreenSaver-1.8.3.zip",
+          "path": "GoodNewsScreenSaver-1.8.3/NOTICE"
+        },
+        {
+          "asset": "GoodNewsScreenSaver-1.8.3.zip",
+          "path": "GoodNewsScreenSaver-1.8.3/licenses/LICENSE.qrcodegen.txt"
+        }
+      ]
+    },
+    {
+      "id": "KBEScreenSaver",
+      "component": "kbe",
+      "repo": "fixsomebits/KBEScreenSaver",
+      "version": "1.7.4",
+      "tag": "v1.7.4",
+      "license": "GPL-3.0-or-later",
+      "description": {
+        "en": "Ken Burns slideshow of your own photos",
+        "cs": "Prezentace vlastních fotografií s efektem Kena Burnse",
+        "da": "Ken Burns-diasshow med dine egne billeder",
+        "de": "Ken-Burns-Diashow mit Ihren eigenen Fotos",
+        "es": "Presentación de sus fotos con efecto Ken Burns",
+        "fi": "Ken Burns -diaesitys omista valokuvistasi",
+        "fr": "Diaporama de vos photos avec effet Ken Burns",
+        "it": "Presentazione delle proprie foto con effetto Ken Burns",
+        "nl": "Ken Burns-diavoorstelling van uw eigen foto's",
+        "nb": "Ken Burns-lysbildefremvisning av dine egne bilder",
+        "pl": "Pokaz własnych zdjęć z efektem Kena Burnsa",
+        "pt": "Apresentação das suas fotos com efeito Ken Burns",
+        "ru": "Слайд-шоу ваших фотографий с эффектом Кена Бёрнса",
+        "sv": "Ken Burns-bildspel med dina egna foton",
+        "uk": "Слайд-шоу ваших фотографій з ефектом Кена Бернса"
+      },
+      "userData": [
+        "{localappdata}\\KBEScreenSaver"
+      ],
+      "assets": [
+        {
+          "name": "KBEScreenSaver-1.7.4.zip",
+          "sha256": "cb99c5b3a8d08a70de2ff2f2201e4f42c7c24ed0d2606585a0edf0b1bf5c0ddf"
+        }
+      ],
+      "scr": {
+        "x64": {
+          "asset": "KBEScreenSaver-1.7.4.zip",
+          "path": "KBEScreenSaver-1.7.4/KBEScreenSaver.scr"
+        }
+      },
+      "docs": [
+        {
+          "asset": "KBEScreenSaver-1.7.4.zip",
+          "path": "KBEScreenSaver-1.7.4/README.md"
+        },
+        {
+          "asset": "KBEScreenSaver-1.7.4.zip",
+          "path": "KBEScreenSaver-1.7.4/LICENSE"
+        },
+        {
+          "asset": "KBEScreenSaver-1.7.4.zip",
+          "path": "KBEScreenSaver-1.7.4/NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "NerdScreenSaver",
+      "component": "nerd",
+      "repo": "fixsomebits/NerdScreenSaver",
+      "version": "1.7.2",
+      "tag": "v1.7.2",
+      "license": "GPL-3.0-or-later",
+      "description": {
+        "en": "IT and internet terms with short explanations",
+        "cs": "Pojmy z IT a internetu s krátkým vysvětlením",
+        "da": "It- og internetbegreber med korte forklaringer",
+        "de": "IT- und Internet-Begriffe mit kurzen Erklärungen",
+        "es": "Términos de informática e internet con breves explicaciones",
+        "fi": "IT- ja internet-termejä lyhyine selityksineen",
+        "fr": "Termes d'informatique et d'internet avec de courtes explications",
+        "it": "Termini informatici e di internet con brevi spiegazioni",
+        "nl": "IT- en internettermen met korte uitleg",
+        "nb": "IT- og internettbegreper med korte forklaringer",
+        "pl": "Pojęcia informatyczne i internetowe z krótkimi objaśnieniami",
+        "pt": "Termos de informática e internet com breves explicações",
+        "ru": "Термины из мира ИТ и интернета с краткими пояснениями",
+        "sv": "IT- och internettermer med korta förklaringar",
+        "uk": "Терміни зі світу ІТ та інтернету з короткими поясненнями"
+      },
+      "userData": [
+        "{userappdata}\\NerdScreenSaver"
+      ],
+      "assets": [
+        {
+          "name": "NerdScreenSaver-1.7.2.zip",
+          "sha256": "ed026c17f5d701ac720687b181070fc30ffeaa987dc9e4a2efaa103c784970d6"
+        }
+      ],
+      "scr": {
+        "x64": {
+          "asset": "NerdScreenSaver-1.7.2.zip",
+          "path": "NerdScreenSaver-1.7.2/NerdScreenSaver.scr"
+        }
+      },
+      "docs": [
+        {
+          "asset": "NerdScreenSaver-1.7.2.zip",
+          "path": "NerdScreenSaver-1.7.2/README.md"
+        },
+        {
+          "asset": "NerdScreenSaver-1.7.2.zip",
+          "path": "NerdScreenSaver-1.7.2/TERMS.md"
+        },
+        {
+          "asset": "NerdScreenSaver-1.7.2.zip",
+          "path": "NerdScreenSaver-1.7.2/CHANGELOG.md"
+        },
+        {
+          "asset": "NerdScreenSaver-1.7.2.zip",
+          "path": "NerdScreenSaver-1.7.2/LICENSE"
+        },
+        {
+          "asset": "NerdScreenSaver-1.7.2.zip",
+          "path": "NerdScreenSaver-1.7.2/NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "RandomScreensaver",
+      "component": "random",
+      "repo": "fixsomebits/RandomScreensaver",
+      "version": "1.4.2",
+      "tag": "v1.4.2",
+      "license": "GPL-3.0-or-later",
+      "description": {
+        "en": "Starts a random installed screen saver",
+        "cs": "Spustí náhodný nainstalovaný spořič obrazovky",
+        "da": "Starter en tilfældig installeret pauseskærm",
+        "de": "Startet einen zufälligen installierten Bildschirmschoner",
+        "es": "Inicia al azar uno de los protectores de pantalla instalados",
+        "fi": "Käynnistää satunnaisen asennetun näytönsäästäjän",
+        "fr": "Lance au hasard un économiseur d'écran installé",
+        "it": "Avvia a caso uno degli screensaver installati",
+        "nl": "Start een willekeurige geïnstalleerde schermbeveiliging",
+        "nb": "Starter en tilfeldig installert skjermsparer",
+        "pl": "Uruchamia losowy zainstalowany wygaszacz ekranu",
+        "pt": "Inicia ao acaso uma das proteções de ecrã instaladas",
+        "ru": "Запускает случайную установленную заставку",
+        "sv": "Startar en slumpmässig installerad skärmsläckare",
+        "uk": "Запускає випадкову встановлену заставку"
+      },
+      "userData": [],
+      "assets": [
+        {
+          "name": "RandomScreensaver-1.4.2.zip",
+          "sha256": "edf217fe542f08fa3064c7a3d1338c43cb7028591a008407fd92b3ccdefeffbd"
+        }
+      ],
+      "scr": {
+        "x64": {
+          "asset": "RandomScreensaver-1.4.2.zip",
+          "path": "RandomScreensaver-1.4.2/RandomScreensaver.scr"
+        }
+      },
+      "docs": [
+        {
+          "asset": "RandomScreensaver-1.4.2.zip",
+          "path": "RandomScreensaver-1.4.2/README.md"
+        },
+        {
+          "asset": "RandomScreensaver-1.4.2.zip",
+          "path": "RandomScreensaver-1.4.2/CHANGELOG.md"
+        },
+        {
+          "asset": "RandomScreensaver-1.4.2.zip",
+          "path": "RandomScreensaver-1.4.2/LICENSE"
+        },
+        {
+          "asset": "RandomScreensaver-1.4.2.zip",
+          "path": "RandomScreensaver-1.4.2/NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "VideoWallScreenSaver",
+      "component": "videowall",
+      "repo": "fixsomebits/VideoWallScreenSaver",
+      "version": "1.5.4",
+      "tag": "v1.5.4",
+      "license": "GPL-3.0-or-later",
+      "description": {
+        "en": "Video wall of webcams, your own cameras and videos (videos and streams via VLC)",
+        "cs": "Videostěna z webkamer, vlastních kamer a videí (videa a streamy přes VLC)",
+        "da": "Videovæg med webkameraer, egne kameraer og videoer (videoer og streams via VLC)",
+        "de": "Videowand aus Webcams, eigenen Kameras und Videos (Videos und Streams über VLC)",
+        "es": "Videowall con webcams, cámaras propias y vídeos (vídeos y streams con VLC)",
+        "fi": "Videoseinä verkkokameroista, omista kameroista ja videoista (videot ja suoratoistot VLC:llä)",
+        "fr": "Mur vidéo : webcams, vos caméras et vidéos (vidéos et flux via VLC)",
+        "it": "Parete video con webcam, telecamere proprie e video (video e streaming tramite VLC)",
+        "nl": "Videowand met webcams, eigen camera's en video's (video's en streams via VLC)",
+        "nb": "Videovegg med webkameraer, egne kameraer og videoer (videoer og strømmer via VLC)",
+        "pl": "Ściana wideo: kamery internetowe, własne kamery i filmy (filmy i strumienie przez VLC)",
+        "pt": "Parede de vídeo com webcams, câmaras próprias e vídeos (vídeos e streams via VLC)",
+        "ru": "Видеостена: веб-камеры, свои камеры и видео (видео и потоки через VLC)",
+        "sv": "Videovägg med webbkameror, egna kameror och videor (videor och strömmar via VLC)",
+        "uk": "Відеостіна: вебкамери, власні камери та відео (відео й потоки через VLC)"
+      },
+      "userData": [
+        "{userappdata}\\VideoWallScreenSaver"
+      ],
+      "assets": [
+        {
+          "name": "VideoWallScreenSaver-1.5.4.zip",
+          "sha256": "d063eeac83a3bd43d0e52fb4327f5fe3d975794df6723668a40de6344c0646e2"
+        }
+      ],
+      "scr": {
+        "x64": {
+          "asset": "VideoWallScreenSaver-1.5.4.zip",
+          "path": "VideoWallScreenSaver-1.5.4/VideoWallScreenSaver.scr"
+        }
+      },
+      "docs": [
+        {
+          "asset": "VideoWallScreenSaver-1.5.4.zip",
+          "path": "VideoWallScreenSaver-1.5.4/README.md"
+        },
+        {
+          "asset": "VideoWallScreenSaver-1.5.4.zip",
+          "path": "VideoWallScreenSaver-1.5.4/CHANGELOG.md"
+        },
+        {
+          "asset": "VideoWallScreenSaver-1.5.4.zip",
+          "path": "VideoWallScreenSaver-1.5.4/LICENSE"
+        },
+        {
+          "asset": "VideoWallScreenSaver-1.5.4.zip",
+          "path": "VideoWallScreenSaver-1.5.4/NOTICE"
+        },
+        {
+          "asset": "VideoWallScreenSaver-1.5.4.zip",
+          "path": "VideoWallScreenSaver-1.5.4/docs/CAMERAS.md"
+        }
+      ]
+    }
+  ]
+}
