@@ -40,6 +40,10 @@ The setup also installs the README, license and changelog of every selected scre
 3. At the end, the setup can open the Windows *Screen Saver Settings*. Select a screen saver
    there; its own options are available under *Settings...*.
 
+![Choosing the screen savers in the setup (German)](docs/screenshots/setup_de.png)
+
+*Choosing the screen savers in the setup, here in German.*
+
 The setup is available in 15 European languages (Čeština, Dansk, Deutsch, English, Español, Français,
 Italiano, Nederlands, Norsk, Polski, Português, Suomi, Svenska, Русский, Українська). The language is
 chosen automatically from the Windows language; English is used if it is not available.
