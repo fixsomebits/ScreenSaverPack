@@ -45,8 +45,10 @@ The setup also installs the README, license and changelog of every selected scre
 *Choosing the screen savers in the setup, here in German.*
 
 The setup is available in 15 European languages (Čeština, Dansk, Deutsch, English, Español, Français,
-Italiano, Nederlands, Norsk, Polski, Português, Suomi, Svenska, Русский, Українська). The language is
-chosen automatically from the Windows language; English is used if it is not available.
+Italiano, Nederlands, Norsk, Polski, Português, Suomi, Svenska, Русский, Українська). If one of them
+matches the Windows display language, the setup uses it without asking. Otherwise it shows a short
+selection dialog to choose one of these languages. To choose a language yourself, start the setup with
+`/LANG=<language>`, e.g. `/LANG=english` (see [Silent installation](#silent-installation)).
 
 If the Windows *Screen Saver Settings* or one of the screen savers are still open, the setup and the
 uninstaller offer to close them first, so that the files can be replaced or removed.
