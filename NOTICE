@@ -89,6 +89,12 @@ are installed together with it to
     https://github.com/fixsomebits/RandomScreensaver
     GPL-3.0-or-later with additional terms (NOTICE) - Markus Debus
 
+  SlideShowScreenSaver
+    https://github.com/fixsomebits/SlideShowScreenSaver
+    GPL-3.0-or-later with additional terms and permissions (NOTICE) -
+    Markus Debus; built with AutoIt, contains the AutoIt runtime
+    (AutoIt license, https://www.autoitscript.com/autoit3/docs/license.htm)
+
   VideoWallScreenSaver
     https://github.com/fixsomebits/VideoWallScreenSaver
     GPL-3.0-or-later with additional terms (NOTICE) - Markus Debus;
@@ -99,7 +105,7 @@ The setup program and uninstaller are created with Inno Setup
 (https://jrsoftware.org/isinfo.php) by Jordan Russell and Martijn Laan,
 under the Inno Setup License.
 
-The screen savers are built with MinGW-w64/GCC and contain parts of the
+The other screen savers are built with MinGW-w64/GCC and contain parts of the
 GCC runtime libraries (GPL-3.0 with the GCC Runtime Library Exception) and
 of the mingw-w64 runtime (permissive licenses, see
 licenses/COPYING.MinGW-w64-runtime.txt).

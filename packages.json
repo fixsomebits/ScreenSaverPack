@@ -341,6 +341,62 @@
       ]
     },
     {
+      "id": "SlideShowScreenSaver",
+      "component": "slideshow",
+      "repo": "fixsomebits/SlideShowScreenSaver",
+      "version": "1.6.3",
+      "tag": "v1.6.3",
+      "license": "GPL-3.0-or-later",
+      "description": {
+        "en": "Slideshow of pictures and texts, also across several monitors",
+        "cs": "Prezentace obrázků a textů, i na více monitorech",
+        "da": "Diasshow med billeder og tekster, også på flere skærme",
+        "de": "Diashow mit Bildern und Texten, auch über mehrere Monitore",
+        "es": "Presentación de imágenes y textos, también en varios monitores",
+        "fi": "Diaesitys kuvista ja teksteistä, myös usealla näytöllä",
+        "fr": "Diaporama d'images et de textes, aussi sur plusieurs écrans",
+        "it": "Presentazione di immagini e testi, anche su più monitor",
+        "nl": "Diavoorstelling met afbeeldingen en teksten, ook over meerdere monitoren",
+        "nb": "Lysbildefremvisning med bilder og tekster, også på flere skjermer",
+        "pl": "Pokaz slajdów z obrazami i tekstami, także na kilku monitorach",
+        "pt": "Apresentação de imagens e textos, também em vários monitores",
+        "ru": "Слайд-шоу из картинок и текстов, в том числе на нескольких мониторах",
+        "sv": "Bildspel med bilder och texter, även över flera skärmar",
+        "uk": "Слайд-шоу з картинок і текстів, зокрема на кількох моніторах"
+      },
+      "userData": [],
+      "assets": [
+        {
+          "name": "SlideShowScreenSaver-1.6.3.zip",
+          "sha256": ""
+        }
+      ],
+      "scr": {
+        "x64": {
+          "asset": "SlideShowScreenSaver-1.6.3.zip",
+          "path": "SlideShowScreenSaver-1.6.3/SlideShowScreenSaver.scr"
+        }
+      },
+      "docs": [
+        {
+          "asset": "SlideShowScreenSaver-1.6.3.zip",
+          "path": "SlideShowScreenSaver-1.6.3/README.md"
+        },
+        {
+          "asset": "SlideShowScreenSaver-1.6.3.zip",
+          "path": "SlideShowScreenSaver-1.6.3/CHANGELOG.md"
+        },
+        {
+          "asset": "SlideShowScreenSaver-1.6.3.zip",
+          "path": "SlideShowScreenSaver-1.6.3/LICENSE"
+        },
+        {
+          "asset": "SlideShowScreenSaver-1.6.3.zip",
+          "path": "SlideShowScreenSaver-1.6.3/NOTICE"
+        }
+      ]
+    },
+    {
       "id": "VideoWallScreenSaver",
       "component": "videowall",
       "repo": "fixsomebits/VideoWallScreenSaver",
