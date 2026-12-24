@@ -69,8 +69,8 @@ The setup supports the usual Inno Setup command line options, for example for so
 distribution:
 
 ```bat
-ScreenSaverPack-1.5.9-Setup.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
-ScreenSaverPack-1.5.9-Setup.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /COMPONENTS="goodnews,kbe,random"
+ScreenSaverPack-1.6.0-Setup.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
+ScreenSaverPack-1.6.0-Setup.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /COMPONENTS="goodnews,kbe,random"
 ```
 
 | Option | Meaning |

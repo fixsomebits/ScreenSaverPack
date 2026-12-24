@@ -1,6 +1,6 @@
 {
   "comment": "Screen savers bundled in ScreenSaverPack. Each entry pins one GitHub release: tag, ZIP asset(s) and their SHA-256. tools/Fetch-Payload.ps1 downloads, verifies and unpacks them into payload\\. To update a screen saver, change tag/version/asset names/paths and run tools\\Fetch-Payload.ps1 -UpdateHashes. description contains one text per setup language (see installer\\ScreenSaverPack.iss). packVersion is the version of the pack (installer) itself. Release files follow the scheme <Name>-<version>.zip with one folder of the same name that contains the 64-bit <Name>.scr (releases are 64-bit only).",
-  "packVersion": "1.5.9",
+  "packVersion": "1.6.0",
   "packages": [
     {
       "id": "BoingBallScreensaver",
