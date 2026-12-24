@@ -17,7 +17,7 @@ contains exactly the signed `.scr` files of their GitHub releases.
 | [KBEScreenSaver](https://github.com/fixsomebits/KBEScreenSaver) | [1.7.4](https://github.com/fixsomebits/KBEScreenSaver/releases/tag/v1.7.4) | Ken Burns slideshow of your own photos | x64 | GPL-3.0-or-later |
 | [NerdScreenSaver](https://github.com/fixsomebits/NerdScreenSaver) | [1.7.2](https://github.com/fixsomebits/NerdScreenSaver/releases/tag/v1.7.2) | IT and internet terms with short explanations | x64 | GPL-3.0-or-later |
 | [RandomScreensaver](https://github.com/fixsomebits/RandomScreensaver) | [1.4.2](https://github.com/fixsomebits/RandomScreensaver/releases/tag/v1.4.2) | A random installed screen saver (individual ones can be excluded) | x64 | GPL-3.0-or-later |
-| [SlideShowScreenSaver](https://github.com/fixsomebits/SlideShowScreenSaver) | [1.6.3](https://github.com/fixsomebits/SlideShowScreenSaver/releases/tag/v1.6.3) | A slideshow of pictures and texts, also across several monitors | x64 | GPL-3.0-or-later |
+| [SlideShowScreenSaver](https://github.com/fixsomebits/SlideShowScreenSaver) | [1.6.3](https://github.com/fixsomebits/SlideShowScreenSaver/releases/tag/v1.6.3) | A slideshow about the Sun, the planets, the Moon and Pluto (texts in English) | x64 | GPL-3.0-or-later |
 | [VideoWallScreenSaver](https://github.com/fixsomebits/VideoWallScreenSaver) | [1.5.4](https://github.com/fixsomebits/VideoWallScreenSaver/releases/tag/v1.5.4) | A video wall of public webcams, your own IP cameras and local videos (videos and streams via VLC) | x64 | GPL-3.0-or-later |
 
 Details, screenshots and settings of each screen saver are described in its own repository.
