@@ -110,6 +110,8 @@ $payloadJson = Join-Path $Root 'payload\payload.json'
 if (-not (Test-Path -LiteralPath $payloadJson)) { throw 'payload\ is missing - run without -SkipFetch.' }
 $payload = [IO.File]::ReadAllText($payloadJson) | ConvertFrom-Json
 $version = [string]$payload.packVersion
+$manifestVersion = [string]([IO.File]::ReadAllText((Join-Path $Root 'packages.json')) | ConvertFrom-Json).packVersion
+if ($version -ne $manifestVersion) { throw "payload\ is for version $version, packages.json says $manifestVersion - run without -SkipFetch." }
 
 # --- 2. Compile ----------------------------------------------------------------
 $isccPath = Find-ISCC

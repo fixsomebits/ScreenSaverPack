@@ -10,7 +10,7 @@ rem   build.cmd -Sign -CertThumbprint <sha1>      signed build with this certifi
 rem   build.cmd -Sign -SignCommand "<command>"    signed build with your own tool
 rem
 rem All parameters are passed to tools\Build.ps1 (see there for details).
-rem Requires Windows, PowerShell 5.1 or later and Inno Setup 6.4 or later.
+rem Requires Windows, PowerShell 5.1 or later and Inno Setup 6.5 or later.
 
 setlocal
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0tools\Build.ps1" %*

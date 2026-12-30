@@ -106,13 +106,11 @@ Name: "custom"; Description: "{cm:TypeCustom}"; Flags: iscustom
 
 ; ---------------------------------------------------------------------------
 ; One component per screen saver (generated from payload\packages.iss).
-; The .scr files go to {sys}; ExtraDiskSpaceRequired adds their size to the
-; size shown on the components page.
 ; ---------------------------------------------------------------------------
 #define i 0
 
 #sub EmitComponent
-  #emit 'Name: "' + SaverComp[i] + '"; Description: "' + SaverId[i] + ' ' + SaverVer[i] + ' - {cm:Desc_' + SaverComp[i] + '}' + '"; Types: full; ExtraDiskSpaceRequired: ' + Str(FileSize(AddBackslash(SourcePath) + Payload + '\' + SaverId[i] + '\x64\' + SaverId[i] + '.scr'))
+  #emit 'Name: "' + SaverComp[i] + '"; Description: "' + SaverId[i] + ' ' + SaverVer[i] + ' - {cm:Desc_' + SaverComp[i] + '}' + '"; Types: full'
 #endsub
 
 [Components]
@@ -147,6 +145,7 @@ Type: files; Name: "{sys}\CCGoodNewsScreenSaver.scr"; Components: goodnews
 Type: files; Name: "{sys}\CCKBDScreenSaver.scr"; Components: kbe
 Type: files; Name: "{sys}\CCNerdScreenSaver.scr"; Components: nerd
 Type: files; Name: "{sys}\CCRandomScreensaver.scr"; Components: random
+Type: files; Name: "{sys}\CCVideoWallScreenSaver.scr"; Components: videowall
 
 [Run]
 Filename: "{sys}\control.exe"; Parameters: "desk.cpl,,@screensaver"; WorkingDir: "{win}"; Description: "{cm:OpenSettings}"; Flags: postinstall nowait skipifsilent runasoriginaluser
@@ -220,6 +219,36 @@ begin
   Result := ExpandConstant('{app}\' + Id);
 end;
 
+{ Former file names (without .scr) of screen saver <Id>, separated by '|' -
+  the same names as in [InstallDelete]. }
+function OldNames(const Id: String): String;
+begin
+  Result := 'CC' + Id;
+  if Id = 'BoingBallScreensaver' then
+    Result := Result + '|BoingBallSaver'
+  else if Id = 'DigitalRainScreenSaver' then
+    Result := Result + '|CCMatrixScreenSaver'
+  else if Id = 'KBEScreenSaver' then
+    Result := Result + '|CCKBDScreenSaver';
+end;
+
+{ Cuts the first name off a list separated by '|' }
+function NextName(var List: String): String;
+var
+  P: Integer;
+begin
+  P := Pos('|', List);
+  if P > 0 then
+  begin
+    Result := Copy(List, 1, P - 1);
+    Delete(List, 1, P);
+  end else
+  begin
+    Result := List;
+    List := '';
+  end;
+end;
+
 function HasParam(const Name: String): Boolean;
 var
   I: Integer;
@@ -238,13 +267,20 @@ end;
   which does not contain the name - so the short name is compared as well. }
 function IsActiveScreenSaver(const Id: String): Boolean;
 var
-  Current, ShortName: String;
+  Current, ShortName, Dir, SysDir: String;
 begin
   Result := False;
   if not RegQueryStringValue(HKCU, DesktopKey, 'SCRNSAVE.EXE', Current) then
     Exit;
   Current := Trim(RemoveQuotes(Trim(Current)));
   if Current = '' then
+    Exit;
+  { Only the file in the system folder: a copy with the same name in another folder
+    (e.g. installed for one user) does not belong to the pack }
+  StringChangeEx(Current, '%SystemRoot%', ExpandConstant('{win}'), True);
+  Dir := ExtractFileDir(Current);
+  SysDir := ExpandConstant('{sys}');
+  if (Dir <> '') and (CompareText(Dir, SysDir) <> 0) and (CompareText(Dir, GetShortName(SysDir)) <> 0) then
     Exit;
   if CompareText(ExtractFileName(Current), Id + '.scr') = 0 then
   begin
@@ -274,8 +310,12 @@ procedure DeleteFileNowOrLater(const FileName: String);
 begin
   if FileExists(FileName) and not DeleteFile(FileName) then
   begin
-    { in use (e.g. by the preview) - delete it when Windows restarts }
-    RestartReplace(FileName, '');
+    { in use (e.g. by the preview) - delete it when Windows restarts. Renamed first (possible
+      for a running program), so that a file installed again until then is not deleted. }
+    if RenameFile(FileName, FileName + '.old') then
+      RestartReplace(FileName + '.old', '')
+    else
+      RestartReplace(FileName, '');
     Log('Scheduled for deletion after restart: ' + FileName);
   end;
 end;
@@ -332,6 +372,14 @@ end;
 
 { --- Close open windows ---------------------------------------------------- }
 
+{ Is <ProcessName> the file <Id>.scr? Windows may start it with its short 8.3 name. }
+function IsProcessOf(const ProcessName, Id: String): Boolean;
+begin
+  Result := CompareText(ProcessName, Id + '.scr') = 0;
+  if (not Result) and (Pos('~', ProcessName) > 0) and FileExists(ScrPath(Id)) then
+    Result := CompareText(ProcessName, ExtractFileName(GetShortName(ScrPath(Id)))) = 0;
+end;
+
 { Looks for the Windows Screen Saver Settings (rundll32.exe with desk.cpl) and
   running screen savers of the pack (full screen, preview or settings window).
   Pids receives their process ids - screen savers first, because closing the
@@ -340,7 +388,7 @@ function FindOpenWindows(var Pids: TArrayOfInteger): String;
 var
   Locator, Service, Processes, Process: Variant;
   I, J, Pass: Integer;
-  Name, CommandLine, Line: String;
+  Name, CommandLine, Line, Names: String;
 begin
   Result := '';
   SetArrayLength(Pids, 0);
@@ -358,8 +406,12 @@ begin
         if Pass = 1 then
         begin
           for J := 0 to SaverCount - 1 do
-            if (CompareText(Name, SaverId(J) + '.scr') = 0) or (CompareText(Name, 'CC' + SaverId(J) + '.scr') = 0) then
-              Line := ChangeFileExt(Name, '');
+          begin
+            Names := SaverId(J) + '|' + OldNames(SaverId(J));
+            while (Names <> '') and (Line = '') do
+              if IsProcessOf(Name, NextName(Names)) then
+                Line := SaverId(J);
+          end;
         end
         else if (CompareText(Name, 'rundll32.exe') = 0) and not VarIsNull(Process.CommandLine) then
         begin
@@ -443,13 +495,28 @@ begin
   end;
 end;
 
+var
+  { Screen saver that was active under a former name before the installation }
+  RenamedActive: String;
+
 procedure CurStepChanged(CurStep: TSetupStep);
 var
   I: Integer;
-  Id, Current: String;
+  Id, Names: String;
 begin
   if CurStep = ssInstall then
   begin
+    { Is an old file (see OldNames) the active screen saver of the current user? This has to be
+      found out now, because its short name is only known as long as the file exists. }
+    RenamedActive := '';
+    for I := 0 to SaverCount - 1 do
+    begin
+      Names := OldNames(SaverId(I));
+      while Names <> '' do
+        if IsActiveScreenSaver(NextName(Names)) and WizardIsComponentSelected(SaverComponent(I)) then
+          RenamedActive := SaverId(I);
+    end;
+
     { Changing an existing installation: remove screen savers that were
       installed by the pack before (their documentation folder exists) but
       are no longer selected. Inno Setup would otherwise keep them. }
@@ -467,22 +534,20 @@ begin
   end
   else if CurStep = ssPostInstall then
   begin
-    { The old BoingBallSaver.scr was the active screen saver: switch the
-      current user to the new BoingBallScreensaver. }
-    if WizardIsComponentSelected('boingball') and FileExists(ScrPath('BoingBallScreensaver')) and
-       RegQueryStringValue(HKCU, DesktopKey, 'SCRNSAVE.EXE', Current) then
+    { The active screen saver had a former name: switch the current user to the new file. }
+    if (RenamedActive <> '') and FileExists(ScrPath(RenamedActive)) then
     begin
-      Current := Uppercase(ExtractFileName(RemoveQuotes(Trim(Current))));
-      if (Current = 'BOINGBALLSAVER.SCR') or (Pos('BOINGB~', Current) = 1) then
-      begin
-        RegWriteStringValue(HKCU, DesktopKey, 'SCRNSAVE.EXE', ScrPath('BoingBallScreensaver'));
-        Log('Active screen saver switched from BoingBallSaver to BoingBallScreensaver');
-      end;
+      RegWriteStringValue(HKCU, DesktopKey, 'SCRNSAVE.EXE', ScrPath(RenamedActive));
+      Log('Active screen saver switched to its new name ' + RenamedActive);
     end;
   end;
 end;
 
 { --- Uninstall ------------------------------------------------------------ }
+
+var
+  { Active screen saver before the uninstallation, if it has the name of one of the pack }
+  ActiveBefore: String;
 
 procedure CurUninstallStepChanged(CurUninstallStep: TUninstallStep);
 var
@@ -500,8 +565,20 @@ begin
       Abort;
     end;
   end;
+  { A deselected screen saver that was installed again on its own is removed as well, because
+    the uninstall log still knows its file: do not leave Windows with a missing screen saver }
+  if (CurUninstallStep = usPostUninstall) and (ActiveBefore <> '') and not FileExists(ScrPath(ActiveBefore)) then
+  begin
+    RegDeleteValue(HKCU, DesktopKey, 'SCRNSAVE.EXE');
+    Log('Deactivated removed screen saver ' + ActiveBefore);
+  end;
   if CurUninstallStep <> usUninstall then
     Exit;
+
+  ActiveBefore := '';
+  for I := 0 to SaverCount - 1 do
+    if IsActiveScreenSaver(SaverId(I)) then
+      ActiveBefore := SaverId(I);
 
   { Settings are kept unless the user agrees or /DELETESETTINGS is given }
   DelSettings := HasParam('/DELETESETTINGS');

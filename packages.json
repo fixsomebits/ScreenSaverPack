@@ -1,6 +1,6 @@
 {
   "comment": "Screen savers bundled in ScreenSaverPack. Each entry pins one GitHub release: tag, ZIP asset(s) and their SHA-256. tools/Fetch-Payload.ps1 downloads, verifies and unpacks them into payload\\. To update a screen saver, change tag/version/asset names/paths and run tools\\Fetch-Payload.ps1 -UpdateHashes. description contains one text per setup language (see installer\\ScreenSaverPack.iss). packVersion is the version of the pack (installer) itself. Release files follow the scheme <Name>-<version>.zip with one folder of the same name that contains the 64-bit <Name>.scr (releases are 64-bit only).",
-  "packVersion": "1.6.0",
+  "packVersion": "1.6.1",
   "packages": [
     {
       "id": "BoingBallScreensaver",
@@ -400,8 +400,8 @@
       "id": "VideoWallScreenSaver",
       "component": "videowall",
       "repo": "fixsomebits/VideoWallScreenSaver",
-      "version": "1.5.4",
-      "tag": "v1.5.4",
+      "version": "1.5.5",
+      "tag": "v1.5.5",
       "license": "GPL-3.0-or-later",
       "description": {
         "en": "Video wall of webcams, your own cameras and videos (videos and streams via VLC)",
@@ -425,36 +425,36 @@
       ],
       "assets": [
         {
-          "name": "VideoWallScreenSaver-1.5.4.zip",
-          "sha256": "d063eeac83a3bd43d0e52fb4327f5fe3d975794df6723668a40de6344c0646e2"
+          "name": "VideoWallScreenSaver-1.5.5.zip",
+          "sha256": "2ad2a25a70e9c73aaaf7b786a0db7e213aa604b8d50b62dfa03493a884de9267"
         }
       ],
       "scr": {
         "x64": {
-          "asset": "VideoWallScreenSaver-1.5.4.zip",
-          "path": "VideoWallScreenSaver-1.5.4/VideoWallScreenSaver.scr"
+          "asset": "VideoWallScreenSaver-1.5.5.zip",
+          "path": "VideoWallScreenSaver-1.5.5/VideoWallScreenSaver.scr"
         }
       },
       "docs": [
         {
-          "asset": "VideoWallScreenSaver-1.5.4.zip",
-          "path": "VideoWallScreenSaver-1.5.4/README.md"
+          "asset": "VideoWallScreenSaver-1.5.5.zip",
+          "path": "VideoWallScreenSaver-1.5.5/README.md"
         },
         {
-          "asset": "VideoWallScreenSaver-1.5.4.zip",
-          "path": "VideoWallScreenSaver-1.5.4/CHANGELOG.md"
+          "asset": "VideoWallScreenSaver-1.5.5.zip",
+          "path": "VideoWallScreenSaver-1.5.5/CHANGELOG.md"
         },
         {
-          "asset": "VideoWallScreenSaver-1.5.4.zip",
-          "path": "VideoWallScreenSaver-1.5.4/LICENSE"
+          "asset": "VideoWallScreenSaver-1.5.5.zip",
+          "path": "VideoWallScreenSaver-1.5.5/LICENSE"
         },
         {
-          "asset": "VideoWallScreenSaver-1.5.4.zip",
-          "path": "VideoWallScreenSaver-1.5.4/NOTICE"
+          "asset": "VideoWallScreenSaver-1.5.5.zip",
+          "path": "VideoWallScreenSaver-1.5.5/NOTICE"
         },
         {
-          "asset": "VideoWallScreenSaver-1.5.4.zip",
-          "path": "VideoWallScreenSaver-1.5.4/docs/CAMERAS.md"
+          "asset": "VideoWallScreenSaver-1.5.5.zip",
+          "path": "VideoWallScreenSaver-1.5.5/docs/CAMERAS.md"
         }
       ]
     }

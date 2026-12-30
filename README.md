@@ -18,7 +18,7 @@ contains exactly the signed `.scr` files of their GitHub releases.
 | [NerdScreenSaver](https://github.com/fixsomebits/NerdScreenSaver) | [1.7.2](https://github.com/fixsomebits/NerdScreenSaver/releases/tag/v1.7.2) | IT and internet terms with short explanations | x64 | GPL-3.0-or-later |
 | [RandomScreensaver](https://github.com/fixsomebits/RandomScreensaver) | [1.4.2](https://github.com/fixsomebits/RandomScreensaver/releases/tag/v1.4.2) | A random installed screen saver (individual ones can be excluded) | x64 | GPL-3.0-or-later |
 | [SlideShowScreenSaver](https://github.com/fixsomebits/SlideShowScreenSaver) | [1.6.3](https://github.com/fixsomebits/SlideShowScreenSaver/releases/tag/v1.6.3) | A slideshow about the Sun, the planets, the Moon and Pluto (texts in English) | x64 | GPL-3.0-or-later |
-| [VideoWallScreenSaver](https://github.com/fixsomebits/VideoWallScreenSaver) | [1.5.4](https://github.com/fixsomebits/VideoWallScreenSaver/releases/tag/v1.5.4) | A video wall of public webcams, your own IP cameras and local videos (videos and streams via VLC) | x64 | GPL-3.0-or-later |
+| [VideoWallScreenSaver](https://github.com/fixsomebits/VideoWallScreenSaver) | [1.5.5](https://github.com/fixsomebits/VideoWallScreenSaver/releases/tag/v1.5.5) | A video wall of public webcams, your own IP cameras and local videos (videos and streams via VLC) | x64 | GPL-3.0-or-later |
 
 Details, screenshots and settings of each screen saver are described in its own repository.
 The setup also installs the README, license and changelog of every selected screen saver
@@ -69,8 +69,8 @@ The setup supports the usual Inno Setup command line options, for example for so
 distribution:
 
 ```bat
-ScreenSaverPack-1.6.0-Setup.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
-ScreenSaverPack-1.6.0-Setup.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /COMPONENTS="goodnews,kbe,random"
+ScreenSaverPack-1.6.1-Setup.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
+ScreenSaverPack-1.6.1-Setup.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /COMPONENTS="goodnews,kbe,random"
 ```
 
 | Option | Meaning |
